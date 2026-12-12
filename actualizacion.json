@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.1/TecniCAD-2027-Instalador-1.5.1.exe",
-  "sha256": "40abf93c8e158037dd69410e87c32e2ed40968eb9ab8f6e0552f37eede5c1b29",
-  "notas": "• Licencias y prueba de 14 días\n• Actualización automática\n• Herramienta Distancia, pantalla de inicio y exportación DXF con borde de hoja",
-  "firma": "A7HhzL7ZtFjDW953tdJJtzdIj3kEYv3hPVNRr5EE6_W7Kw7M-qNiwhHmR9ZiUrpnO0s4fK9Ugy-WR2N9dF4LDQ"
+  "version": "1.5.2",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.2/TecniCAD-2027-Instalador-1.5.2.exe",
+  "sha256": "4a00738918e781db5a4f1d09b584c05baad7faabc40ad96c20d31cfcf646e551",
+  "notas": "• Nuevo botón «Comprar licencia por mail» en Ayuda → Licencia\n• El pedido ya va con tu código de equipo: solo completás tu nombre y lo enviás",
+  "firma": "eiyIl0NxahWLFhWUZ9yTdVbjPfg0eJTzly-bMnK-SY3E7MinssH6snh3PapOHlyodudDDT-36SEndGdUqpttOQ"
 }
