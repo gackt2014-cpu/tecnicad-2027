@@ -1,7 +1,7 @@
 {
-  "version": "1.5.4",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.4/TecniCAD-2027-Instalador-1.5.4.exe",
-  "sha256": "958ecb1049a57dce9d603d21161cffcf6e39b56334ad21e858820965d8a8c4db",
-  "notas": "• Ayuda → Cómo se usa: actualizada con todas las novedades (referencias a objetos con F3, copiar y pegar, modificar textos, bloque Cotas, transportador, tablero, barras)\n• Nueva sección de Ayuda: actualizaciones y licencia",
-  "firma": "TzpcP4WPouZC6sYgFtrOgdmxL63JZZTUYT1xWFpI8y7XKaZLNyCkhIRG8zw-jFALrQ7n2K1Tb3G_E8JDci1GOA"
+  "version": "1.5.5",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.5/TecniCAD-2027-Instalador-1.5.5.exe",
+  "sha256": "dd66364087bbd72f66efb4059945006b33519e18046afe1e734aa3ded423cb3d",
+  "notas": "• El aviso de actualización ahora incluye un agradecimiento: «¡Gracias por confiar en nuestro software!» · Desarrollador: Rodrigo Valdez.",
+  "firma": "_fX2DuP3fpihXsE66lrYKCpcPI6i0ccsQuzYgdbbBIjqVwxaPZMSNa79eXwTfCacKkVB86DztM5DH7cPFrTpsA"
 }
