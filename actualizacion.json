@@ -1,7 +1,7 @@
 {
-  "version": "1.5.5",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.5/TecniCAD-2027-Instalador-1.5.5.exe",
-  "sha256": "dd66364087bbd72f66efb4059945006b33519e18046afe1e734aa3ded423cb3d",
-  "notas": "• El aviso de actualización ahora incluye un agradecimiento: «¡Gracias por confiar en nuestro software!» · Desarrollador: Rodrigo Valdez.",
-  "firma": "_fX2DuP3fpihXsE66lrYKCpcPI6i0ccsQuzYgdbbBIjqVwxaPZMSNa79eXwTfCacKkVB86DztM5DH7cPFrTpsA"
+  "version": "1.5.6",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.6/TecniCAD-2027-Instalador-1.5.6.exe",
+  "sha256": "26f6949e7588b6142372fe6dc6fb385a4f8e7308cd8181128c92179c27504272",
+  "notas": "• Lápiz: desde una esquina (por ejemplo donde la escuadra apoya en la paralela) ahora traza en la dirección que arrastrás: hacia arriba, abajo o a los costados.\r\n• Goma: un punto se borra tocando cualquier brazo de su cruz, no solo el centro.",
+  "firma": "uZteLPzSsK4eQOZYibGHgRutUDGknJ0LZI7ShdyFm4yOIXKGAvaXDXvWVaJxinEiYQ1GTAWBU_A-y_Kq-tp7sw"
 }
