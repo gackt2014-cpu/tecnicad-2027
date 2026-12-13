@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.2/TecniCAD-2027-Instalador-1.5.2.exe",
-  "sha256": "4a00738918e781db5a4f1d09b584c05baad7faabc40ad96c20d31cfcf646e551",
-  "notas": "• Nuevo botón «Comprar licencia por mail» en Ayuda → Licencia\n• El pedido ya va con tu código de equipo: solo completás tu nombre y lo enviás",
-  "firma": "eiyIl0NxahWLFhWUZ9yTdVbjPfg0eJTzly-bMnK-SY3E7MinssH6snh3PapOHlyodudDDT-36SEndGdUqpttOQ"
+  "version": "1.5.3",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.3/TecniCAD-2027-Instalador-1.5.3.exe",
+  "sha256": "44ec0bc6dfe67485035e62e0e11692de96fe7576cb1ec308e06350f870b5dcb4",
+  "notas": "• Referencias a objetos con F3 (como AutoCAD): punto final, medio, centro, cuadrante, intersección, perpendicular, tangente, cercano y la hoja/rótulo\n• Marcas de enganche más grandes; en los instrumentos, en naranja\n• El centro del transportador se clava en los puntos del dibujo\n• Copiar, cortar y pegar (Ctrl+C / Ctrl+X / Ctrl+V y botón derecho)\n• Modificar un texto: doble clic o botón derecho\n• Texto en mayúsculas y minúsculas, letra recta o inclinada y altura personalizada\n• Cota continua, terminaciones (flecha, trazo oblicuo, punto) y número de cota recto o inclinado\n• Compás: la abertura se escribe con el teclado\n• Capas: botón de impresora para elegir qué se imprime\n• Regla T de madera en el tablero «Madera clásica»\n• Siempre abre con el tablero normalizado completo y las barras ordenadas\n• Aviso de actualización al abrir: «Actualizar ahora» o «Más tarde»",
+  "firma": "bsGy6vD_ZnR9pn2XpuMpICvVeHx_aLXr6RHqGvdgPc-ehQdSynq4SkKnOpBFl4Qm40ljOYD32qffXD2_hhAnsQ"
 }
