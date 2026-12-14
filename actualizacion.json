@@ -1,7 +1,7 @@
 {
-  "version": "1.5.9",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.9/TecniCAD-2027-Instalador-1.5.9.exe",
-  "sha256": "abf183ec76047d1be5653f8d0ac2ab7c7fb88946ba9ceb71399c1a8334818d7d",
-  "notas": "• Escuadras montadas sobre la paralela: al mover la paralela, el borde de la escuadra o del cartabón también se engancha solo a los puntos del dibujo, igual que cuando se mueve la escuadra suelta.",
-  "firma": "7mbgoIo9woQcgxdQOUiKhHj3jRMQ1xqOtLS86jqahkTKY6BQGcepPeabd6M4GiekGs84c_oUjSCq4iwIkrOWoQ"
+  "version": "1.5.10",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.10/TecniCAD-2027-Instalador-1.5.10.exe",
+  "sha256": "072b8a2956401392fa532cbfb6d47b8f09afa02ca7ee1445e91515aed43f9e6d",
+  "notas": "• Regla y escuadras sueltas: al acercar el borde a dos puntos (dos marcas, o las dos puntas de una figura para cerrarla), el instrumento se acomoda solo para pasar justo por los dos, a cualquier ángulo. Así se traza esa recta usando los elementos de dibujo.",
+  "firma": "9EN6IvsjSFekYAtuJEX8wGo7eLoXSbGpmdU1791IMyiX_T637dwAbcnDLOT9jmcXbIbERUB6N4-4aKzs4VNN-w"
 }
