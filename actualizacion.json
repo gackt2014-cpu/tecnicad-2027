@@ -1,7 +1,7 @@
 {
-  "version": "1.5.11",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.11/TecniCAD-2027-Instalador-1.5.11.exe",
-  "sha256": "d3d30e0d0cb748bc9343a8454bd302aa2c051c600d80c1bec3b49b2a7da2c275",
-  "notas": "• Menú nuevo «Normas IRAM»:\n  – Señal de corte A-A (IRAM 4502-40): con flechas y letras, en tres clics.\n  – Cota de nivel ±0,00 (IRAM 4511).\n  – Símbolos de edificios (IRAM 4525/4526): puertas, ventanas, baño y cocina, a la escala de la lámina.\n  – Tolerancias en las cotas (IRAM 4513): ±0,1 · +0,1/-0,05 · H7. También con clic derecho sobre la cota.\n  – Lista de despiece arriba del rótulo (IRAM 4508) y marcas de plegado a A4 (IRAM 4504).",
-  "firma": "7JyZFfxHnJGEg-oSHNpte219HEKLudCfVmSKo_Nns8QEju5uBSqQ-IEnlipi4E-GHBKQGjC2ZANauQOUQDDVHg"
+  "version": "1.5.12",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.12/TecniCAD-2027-Instalador-1.5.12.exe",
+  "sha256": "f65efb34d4d8733e8ca6140eeaa93ef11d35892347ede0ea5c5febf7ade5b991",
+  "notas": "• Barra de herramientas «Normas IRAM», al lado de «Cotas»: botones para señal de corte A-A, cota de nivel, símbolos de edificios, tolerancia de la cota y lista de despiece.",
+  "firma": "hUpcMNfRcCQ1Xe0ZfAhT08JXdBam_VTdcx-9gtFoiFgrMLefPRLQ85LdZIDS2Bl1Qq4lakVkrhEw3wozUkSVIw"
 }
