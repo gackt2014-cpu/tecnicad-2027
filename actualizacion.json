@@ -1,7 +1,7 @@
 {
-  "version": "1.5.6",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.6/TecniCAD-2027-Instalador-1.5.6.exe",
-  "sha256": "26f6949e7588b6142372fe6dc6fb385a4f8e7308cd8181128c92179c27504272",
-  "notas": "• Lápiz: desde una esquina (por ejemplo donde la escuadra apoya en la paralela) ahora traza en la dirección que arrastrás: hacia arriba, abajo o a los costados.\r\n• Goma: un punto se borra tocando cualquier brazo de su cruz, no solo el centro.",
-  "firma": "uZteLPzSsK4eQOZYibGHgRutUDGknJ0LZI7ShdyFm4yOIXKGAvaXDXvWVaJxinEiYQ1GTAWBU_A-y_Kq-tp7sw"
+  "version": "1.5.7",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.7/TecniCAD-2027-Instalador-1.5.7.exe",
+  "sha256": "70bdcdb4645714c455c5310ca1bff100311544b9bcd72190a36f88d7b644b83a",
+  "notas": "• Escuadras con Shift: apoyada en la paralela y con Shift apretado, el borde de la escuadra o del cartabón se ajusta al milímetro de la escala; la raya donde coincide se pinta roja.",
+  "firma": "nbl2KktVYGiVTP20pbfpoEYV_2T9GCtMU_l6-6jJ_3S5bkpA63q0UhtI1sRKgoewYYWcxp5yS4Pk6_ADN8gHLw"
 }
