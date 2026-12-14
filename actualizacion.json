@@ -1,7 +1,7 @@
 {
-  "version": "1.5.8",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.8/TecniCAD-2027-Instalador-1.5.8.exe",
-  "sha256": "95cd813a701acee3a8f6642a200353cfef341dc3a0edd08f9f4905c1ea0a91bf",
-  "notas": "• Cotas en perspectiva (isométrica, caballera o a ojo): en «Cota» elegí «Perspectiva»; la cota va paralela a la arista y las auxiliares siguen el ángulo del dibujo.\n• Número de la cota: siempre arriba; con botón derecho, «Colocar número debajo» para casos especiales.\n• Franja rosada cuando el borde de la paralela o de una escuadra pasa justo por dos puntos del dibujo: la figura cierra.\n• Escuadras: los puntos del dibujo tienen prioridad sobre el ajuste al milímetro con Shift.\n• Imprimir: impresora, copias y color en la misma vista previa; imprime directo.",
-  "firma": "2RgYlgEc9VkGGCzpzcBl__HP3UJ0mFN-LhUKOpjOyzvPXQHJNdUlRjN3cCAnllzXn6HAu-bZgPO05B-u4jJEVQ"
+  "version": "1.5.9",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.9/TecniCAD-2027-Instalador-1.5.9.exe",
+  "sha256": "abf183ec76047d1be5653f8d0ac2ab7c7fb88946ba9ceb71399c1a8334818d7d",
+  "notas": "• Escuadras montadas sobre la paralela: al mover la paralela, el borde de la escuadra o del cartabón también se engancha solo a los puntos del dibujo, igual que cuando se mueve la escuadra suelta.",
+  "firma": "7mbgoIo9woQcgxdQOUiKhHj3jRMQ1xqOtLS86jqahkTKY6BQGcepPeabd6M4GiekGs84c_oUjSCq4iwIkrOWoQ"
 }
