@@ -1,7 +1,7 @@
 {
-  "version": "1.5.12",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.12/TecniCAD-2027-Instalador-1.5.12.exe",
-  "sha256": "f65efb34d4d8733e8ca6140eeaa93ef11d35892347ede0ea5c5febf7ade5b991",
-  "notas": "• Barra de herramientas «Normas IRAM», al lado de «Cotas»: botones para señal de corte A-A, cota de nivel, símbolos de edificios, tolerancia de la cota y lista de despiece.",
-  "firma": "hUpcMNfRcCQ1Xe0ZfAhT08JXdBam_VTdcx-9gtFoiFgrMLefPRLQ85LdZIDS2Bl1Qq4lakVkrhEw3wozUkSVIw"
+  "version": "1.5.13",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.13/TecniCAD-2027-Instalador-1.5.13.exe",
+  "sha256": "6b6dd42f75ced1628f4221713d88f261e5284269226c6add47124d9d1a56b51e",
+  "notas": "• F4 activa o desactiva las referencias a objetos: aparece un cartel y abajo a la derecha la luz REF queda verde (activadas) o roja (desactivadas). Un clic en REF también las cambia.\r\n• «Ver tablero completo» pasó a la tecla F6.",
+  "firma": "-oDzikZC4lJD7y1LQLsquzmVz19ofPmiOaCqhCU3IWc6Fk4VwTcUe9qWhxF4E6RMWr0ZsJLIQi67rN4U_iKJ4w"
 }
