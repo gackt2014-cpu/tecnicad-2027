@@ -1,7 +1,7 @@
 {
-  "version": "1.5.10",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.10/TecniCAD-2027-Instalador-1.5.10.exe",
-  "sha256": "072b8a2956401392fa532cbfb6d47b8f09afa02ca7ee1445e91515aed43f9e6d",
-  "notas": "• Regla y escuadras sueltas: al acercar el borde a dos puntos (dos marcas, o las dos puntas de una figura para cerrarla), el instrumento se acomoda solo para pasar justo por los dos, a cualquier ángulo. Así se traza esa recta usando los elementos de dibujo.",
-  "firma": "9EN6IvsjSFekYAtuJEX8wGo7eLoXSbGpmdU1791IMyiX_T637dwAbcnDLOT9jmcXbIbERUB6N4-4aKzs4VNN-w"
+  "version": "1.5.11",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.11/TecniCAD-2027-Instalador-1.5.11.exe",
+  "sha256": "d3d30e0d0cb748bc9343a8454bd302aa2c051c600d80c1bec3b49b2a7da2c275",
+  "notas": "• Menú nuevo «Normas IRAM»:\n  – Señal de corte A-A (IRAM 4502-40): con flechas y letras, en tres clics.\n  – Cota de nivel ±0,00 (IRAM 4511).\n  – Símbolos de edificios (IRAM 4525/4526): puertas, ventanas, baño y cocina, a la escala de la lámina.\n  – Tolerancias en las cotas (IRAM 4513): ±0,1 · +0,1/-0,05 · H7. También con clic derecho sobre la cota.\n  – Lista de despiece arriba del rótulo (IRAM 4508) y marcas de plegado a A4 (IRAM 4504).",
+  "firma": "7JyZFfxHnJGEg-oSHNpte219HEKLudCfVmSKo_Nns8QEju5uBSqQ-IEnlipi4E-GHBKQGjC2ZANauQOUQDDVHg"
 }
