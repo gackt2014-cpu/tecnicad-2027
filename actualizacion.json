@@ -1,7 +1,7 @@
 {
-  "version": "1.5.13",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.13/TecniCAD-2027-Instalador-1.5.13.exe",
-  "sha256": "6b6dd42f75ced1628f4221713d88f261e5284269226c6add47124d9d1a56b51e",
-  "notas": "• F4 activa o desactiva las referencias a objetos: aparece un cartel y abajo a la derecha la luz REF queda verde (activadas) o roja (desactivadas). Un clic en REF también las cambia.\r\n• «Ver tablero completo» pasó a la tecla F6.",
-  "firma": "-oDzikZC4lJD7y1LQLsquzmVz19ofPmiOaCqhCU3IWc6Fk4VwTcUe9qWhxF4E6RMWr0ZsJLIQi67rN4U_iKJ4w"
+  "version": "1.5.14",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.14/TecniCAD-2027-Instalador-1.5.14.exe",
+  "sha256": "c5a2f19ff54ec8d8606228ac19483c4119e8876ecac77439d29869a8aeef04d7",
+  "notas": "• Escalar: dos o más escalas en la misma lámina. Seleccioná un detalle o una vista, clic derecho → «Escalar...» (por ejemplo de 1:1 a 2:1) y clic en el punto base. Las cotas siguen mostrando la medida real.\n• Puertas, ventanas, artefactos, cotas de nivel y señales de corte se colocan como bloque: se mueven, copian y borran enteros. Clic derecho: «Descomponer bloque» o «Cambiar punto de inserción». También podés crear tus propios bloques (Edición).\n• Cota de nivel en planta (círculo con dos cuadrantes negros), además de la de corte o vista.\n• F8 activa o desactiva el modo ortogonal: cartel y luz ORTO abajo a la derecha.\n• Largo de la línea con el teclado: mientras trazás con el lápiz (o con un clic y moviendo el mouse) escribí el largo en mm y Enter.\n• Desde el borde de la paralela ahora se puede levantar una línea a mano alzada sin apoyar la escuadra (cerca de 90° se engancha a la perpendicular).\n• Corregido: en «Datos del rótulo» la letra recta no quedaba guardada.\n• En Ayuda → Licencia, durante la prueba, se ve la fecha en que empezó.",
+  "firma": "3Z_SRaqhHI61UkHyaA7g75Vbx8vYwB9kX0lbAyjUXii8QmDBEw-h6KayMhSHjzKH_4nmJcsj3M3ixRdjLSfTkg"
 }
