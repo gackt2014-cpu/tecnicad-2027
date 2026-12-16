@@ -1,7 +1,7 @@
 {
-  "version": "1.5.14",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.14/TecniCAD-2027-Instalador-1.5.14.exe",
-  "sha256": "c5a2f19ff54ec8d8606228ac19483c4119e8876ecac77439d29869a8aeef04d7",
-  "notas": "• Escalar: dos o más escalas en la misma lámina. Seleccioná un detalle o una vista, clic derecho → «Escalar...» (por ejemplo de 1:1 a 2:1) y clic en el punto base. Las cotas siguen mostrando la medida real.\n• Puertas, ventanas, artefactos, cotas de nivel y señales de corte se colocan como bloque: se mueven, copian y borran enteros. Clic derecho: «Descomponer bloque» o «Cambiar punto de inserción». También podés crear tus propios bloques (Edición).\n• Cota de nivel en planta (círculo con dos cuadrantes negros), además de la de corte o vista.\n• F8 activa o desactiva el modo ortogonal: cartel y luz ORTO abajo a la derecha.\n• Largo de la línea con el teclado: mientras trazás con el lápiz (o con un clic y moviendo el mouse) escribí el largo en mm y Enter.\n• Desde el borde de la paralela ahora se puede levantar una línea a mano alzada sin apoyar la escuadra (cerca de 90° se engancha a la perpendicular).\n• Corregido: en «Datos del rótulo» la letra recta no quedaba guardada.\n• En Ayuda → Licencia, durante la prueba, se ve la fecha en que empezó.",
-  "firma": "3Z_SRaqhHI61UkHyaA7g75Vbx8vYwB9kX0lbAyjUXii8QmDBEw-h6KayMhSHjzKH_4nmJcsj3M3ixRdjLSfTkg"
+  "version": "1.5.15",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.15/TecniCAD-2027-Instalador-1.5.15.exe",
+  "sha256": "25370dbca09990c1da1b8ead85b38a3087f012fe14b4b98c9182f902514087c4",
+  "notas": "• Zoom ventana (F7) y zoom en tiempo real (F9), con su propia barra de herramientas. El zoom se acerca de forma suave, sin saltos.\n• Nueva herramienta Desplazar (tecla V): elegí lo que querés mover, punto base y destino. También se puede escribir la distancia y Enter.\n• Pegar como en AutoCAD: Ctrl+V deja lo copiado colgado del mouse y se coloca con un clic.\n• En las escalas de planos edilicios (1:50, 1:75, 1:100, 1:200 y menores) las cotas se escriben en metros con dos decimales y sin unidad (3,45 · 0,15), y lo que escribís con el teclado también va en metros.\n• Letra técnica mejorada según la norma: «a» de dos pisos, letras redondas con lados rectos, ñ con barra y nuevos signos @ [ ] &.",
+  "firma": "j4hMjGwIemtKm4GkS8ZkH66mLh8cAi9suRKJyDtNC2WTuDuwggfRIaXixR1sLWVzwNcPosPCZCtLnnE417_Pgg"
 }
