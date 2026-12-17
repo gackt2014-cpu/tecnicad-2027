@@ -1,7 +1,7 @@
 {
-  "version": "1.5.15",
-  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.15/TecniCAD-2027-Instalador-1.5.15.exe",
-  "sha256": "25370dbca09990c1da1b8ead85b38a3087f012fe14b4b98c9182f902514087c4",
-  "notas": "• Zoom ventana (F7) y zoom en tiempo real (F9), con su propia barra de herramientas. El zoom se acerca de forma suave, sin saltos.\n• Nueva herramienta Desplazar (tecla V): elegí lo que querés mover, punto base y destino. También se puede escribir la distancia y Enter.\n• Pegar como en AutoCAD: Ctrl+V deja lo copiado colgado del mouse y se coloca con un clic.\n• En las escalas de planos edilicios (1:50, 1:75, 1:100, 1:200 y menores) las cotas se escriben en metros con dos decimales y sin unidad (3,45 · 0,15), y lo que escribís con el teclado también va en metros.\n• Letra técnica mejorada según la norma: «a» de dos pisos, letras redondas con lados rectos, ñ con barra y nuevos signos @ [ ] &.",
-  "firma": "j4hMjGwIemtKm4GkS8ZkH66mLh8cAi9suRKJyDtNC2WTuDuwggfRIaXixR1sLWVzwNcPosPCZCtLnnE417_Pgg"
+  "version": "1.5.16",
+  "url": "https://github.com/gackt2014-cpu/tecnicad-2027/releases/download/v1.5.16/TecniCAD-2027-Instalador-1.5.16.exe",
+  "sha256": "102f21cae5670e4854e10e96bd44ebde4d55cfaee27c1683653ad9efee685b84",
+  "notas": "• Corregido: con la hoja despegada ahora se puede ubicar en cualquier milímetro de la paralela. Antes, cerca del centro salteaba algunas marcas (por ejemplo, no dejaba ponerla en el 21).",
+  "firma": "QFl1u6rxmmTKEfxbk4jIOma6jMt3Fmyij415M30o8s6rvTWIxaTwADSIBoX06U7BFB1sNvfsj0YsGeuKgSDkAA"
 }
